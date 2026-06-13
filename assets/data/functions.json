@@ -1,0 +1,40 @@
+{
+  "dholapp": {
+    "Birthday": [
+      {
+        "id": "bd001",
+        "title": "Joyful Birthday Celebration",
+        "description": "A vibrant birthday party filled with traditional dhol beats and family joy.",
+        "details": "This package includes professional dhol players, colorful decorations, cake cutting ceremony, dance performances, and photo booth setup.\n\n- 3 hours live dhol performance\n- Custom theme setup\n- Family group dances\n- High-energy entrance music\n- Suitable for kids & adults",
+        "image_url": "assets/functionpics/birthday_dhol_image.jpeg"
+      }
+    ],
+    "Mehndi": [
+      {
+        "id": "md001",
+        "title": "Traditional Mehndi Night",
+        "description": "Beautiful henna night celebration with soulful dhol music and laughter.",
+        "details": "Classic mehndi event featuring expert henna artists, traditional attire, live dhol performance, folk songs, and delicious food stalls.\n\n- 2–3 hours dhol & dance\n- Professional mehndi application\n- Bride & guests seating arrangement\n- Garland & floral decor\n- Evening cultural performances",
+        "image_url": "assets/functionpics/mehndi_dhol_image.jpeg"
+      }
+    ],
+    "Barat": [
+      {
+        "id": "br001",
+        "title": "Grand Barat Procession",
+        "description": "Energetic and royal barat entry with powerful dhol sounds and celebration.",
+        "details": "Traditional wedding barat with horse/car entry, multiple dhol players, firecrackers coordination, dance groups, and loud celebratory music.\n\n- 1.5–2 hours procession\n- Lead dhol team (4–6 players)\n- Flower shower & band baja\n- Route decoration support\n- High-energy baraat vibe",
+        "image_url": "assets/functionpics/barat_dhol_image.jpeg"
+      }
+    ],
+    "Custom": [
+      {
+        "id": "cs001",
+        "title": "Fully Customized Event",
+        "description": "Create your dream event exactly the way you want with flexible dhol services.",
+        "details": "100% tailor-made package — choose your theme, duration, music style, number of dhol players, special entries, surprise elements, and more.\n\n- Personal event consultant\n- Custom dhol composition possible\n- Any venue / timing support\n- Mix of traditional & modern beats\n- Perfect for birthdays, anniversaries, corporate, sangeet, etc.",
+        "image_url": "assets/functionpics/custom_dhol_image.jpeg"
+      }
+    ]
+  }
+}
